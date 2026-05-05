@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Registration</title>
+  </head>
+  <body>
+    <a href="/">Home</a>
+
+    <h1>User Registration</h1>
+    <hr />
+<!-- http://127.0.0.1:5500/form.html -->
+
+    <form action="" method="get" enctype="">
+      <p>
+        <label>username</label>
+        <input name="username" type="text" required/>
+      </p>
+
+      <p>
+        <label>Email</label>
+        <input 
+        name="Email"
+        type="email" />
+      </p>
+
+      <p>
+        <label>Number</label>
+        <input 
+        name="number"
+        type="number" />
+      </p>
+
+      <p>
+        <label>Password</label>
+        <input type="password" />
+      </p>
+
+      <p>
+        <label>LinkedIn</label>
+        <input type="url" />
+      </p>
+      <p>
+        <label>DOB:</label>
+        <input type="date" />
+      </p>
+
+      <p>
+        <label>Message</label>
+        <textarea cols="45" rows="15"></textarea>
+      </p>
+
+      <p>
+        <label>Upload Resume:</label>
+        <input type="file" multiple />
+      </p>
+
+      <!-- radio button  -->
+
+      <p>
+        <label for="">Gender</label>
+        <input name="gender" type="radio" />
+
+        <label for="">Male</label>
+        <input name="gender" type="radio" />
+        <label for="">Female</label>
+        <input name="gender" type="radio" />
+        <label for="">N/A</label>
+        <input name="gender" type="radio" />
+      </p>
+
+
+        <!-- checkbox -->
+
+
+        <p>
+<label for="">What do you want to learn?</label> <br />
+<input type="checkbox"><label for="">HTML</label><br/ >
+<input type="checkbox"><label for="">css</label><br/>
+<input type="checkbox"><label for="">javascript</label>
+
+        </p>
+
+        <hr />
+
+        <p>
+          <input type="checkbox" name="" id="" />
+          <label for="">I accept the term and condition</label>
+        </p>
+
+        <!-- drop down select  -->
+
+
+        <p>
+
+          <label for="">Fruit list</label>
+          <select name="" id="" multiple>
+            <option value="">-----select ---</option>
+            <option value="">banana</option>
+            <option value="">oranges</option>
+            <option value="">kiwi</option>
+            <option value="">apples</option>
+          </select>
+        </p>
+
+        <p>
+             <label for="">Fruit and veges list</label>
+          <select name="" id="" multiple>
+            <optgroup label="fruits">
+
+          
+            <option value="">-----select ---</option>
+               <option value="">banana</option>
+            <option value="">oranges</option>
+            <option value="">kiwi</option>
+            <option value="">apples</option>
+              </optgroup>
+
+              <optgroup label="veges">
+
+          
+            <option value="">-----select ---</option>
+            <option value="">potatopes</option>
+            <option value="">tomatoes</option>
+            <option value="">kiwi</option>
+            <option value="">apples</option>
+              </optgroup>
+          </select>
+        </p>
+
+
+        <!-- datalist 
+          -->
+<p>
+  <label for="">Fruit and veges list</label>
+
+  <input type="text" list="linked"/>
+
+  <datalist id="linked">
+
+
+            <option value="banana">banana</option>
+            <option value="oranges">oranges</option>
+            <option value="kiwi">kiwi</option>
+          
+            <option value="pot">potatopes</option>
+            <option value="tom">tomatoes</option>
+            <option value="kiw">kiwi</option>
+            <option value="app">apples</option>
+  </datalist>
+</p>
+<p>
+   <button>Submit</button>
+</p>
+       
+        </form>
+  </form>
+    </form>
+  </body>
+</html>

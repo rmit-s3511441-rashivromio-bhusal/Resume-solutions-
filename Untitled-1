@@ -1,0 +1,13 @@
+http://127.0.0.1:5500/form.html?username=gfgds&Email=sdfg%40gmail&number=11111
+
+http://127.0.0.1:5500/form.html?username=pppp&Email=p%40ga&number=1111
+
+
+
+===== post
+
+
+http://127.0.0.1:5500/form.html
+
+
+
